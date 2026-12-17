@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="./assets/project-hero.svg" width="100%" alt="Agri Doctor project banner">
+
+</div>
+
 # 🌿 Agri Doctor — AI Crop Disease Diagnosis & Advisory
 
 A beginner-friendly **Streamlit** web application that uses a **two-agent AI workflow** powered by **IBM watsonx.ai (Granite 4 H Small)** to diagnose crop diseases from plant images and generate farmer-friendly treatment advisories.

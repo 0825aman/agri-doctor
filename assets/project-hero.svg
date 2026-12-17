@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+<rect width="900" height="180" rx="16" fill="#112316"/>
+<path d="M0 170C180 135 300 170 470 122S740 155 900 88V180H0Z" fill="#70C47A" opacity=".10"/>
+<circle cx="790" cy="90" r="58" fill="#70C47A" opacity=".12"/><path d="M790 42C835 72 830 125 790 145C750 125 745 72 790 42Z" fill="#70C47A" opacity=".75"/><path d="M790 55V142" stroke="#F7FFF9" stroke-width="3"/>
+<text x="55" y="75" font-family="Segoe UI,Arial,sans-serif" font-size="38" font-weight="700" fill="#FFFFFF">Agri Doctor</text>
+<text x="58" y="112" font-family="Segoe UI,Arial,sans-serif" font-size="17" fill="#D7F5D7">AI crop diagnosis and advisory</text>
+<text x="58" y="145" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#FFFFFF" opacity=".72">Python • Streamlit • IBM watsonx.ai • IBM Granite</text>
+</svg>
